@@ -413,7 +413,7 @@ const reviews = [
     adPlatformLink: "https://share.google/nbOKlWpMNAy7DfqIE",
     body: "Jeff was absolutely amazing to work with. From our initial introduction, he was warm, welcoming, and incredibly helpful from start to finish. He was even able to accommodate last-minute changes for our big day, which made a world of difference.\n\nMy entire experience with Jeff was wonderful, and I never had any doubts or worries working with him. He answered every question I had and was so communicative throughout the entire process. He was professional, reliable, and truly a pleasure to work with.\n\nHis beautiful talent made our wedding day that much more special, and I would absolutely recommend him to anyone looking for an exceptional violist.",
     note: "\nThis review has been edited for clarity.",
-    clientPhoto: "assets/imgs/4-testimonials/client-photos/alexis-temp.jpg",
+    clientPhoto: "assets/imgs/4-testimonials/client-photos/alexis.jpg",
     name: "Alexis",
     metadata: "Bride ∙ Jul 2026"
   },
