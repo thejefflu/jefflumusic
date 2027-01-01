@@ -171,20 +171,20 @@ nav7.addEventListener('click', function() {
   smoothScroll('.scroll-helper-music', 1500);
 });
 
-var nav8 = document.querySelector('.nav-music-4');
-nav8.addEventListener('click', function() {
-  smoothScroll('.scroll-helper-music', 1500);
-});
+// var nav8 = document.querySelector('.nav-music-4');
+// nav8.addEventListener('click', function() {
+//   smoothScroll('.scroll-helper-music', 1500);
+// });
 
 var nav9 = document.querySelector('.nav-contact-1');
 nav9.addEventListener('click', function() {
   smoothScroll('.scroll-helper-bottom', 1500);
 });
 
-var nav10 = document.querySelector('.nav-services-1');
-nav10.addEventListener('click', function() {
-  smoothScroll('.scroll-helper-services', 1500);
-});
+// var nav10 = document.querySelector('.nav-services-1');
+// nav10.addEventListener('click', function() {
+//   smoothScroll('.scroll-helper-services', 1500);
+// });
 
 var nav11 = document.querySelector('.nav-contact-2');
 nav11.addEventListener('click', function() {
